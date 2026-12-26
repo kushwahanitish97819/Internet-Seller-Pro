@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Internet Seller Pro</string>
+    <string name="brand_title">INTERNET SELLER PRO</string>
+    <string name="brand_tagline">Your Internet Marketplace</string>
+    <string name="demo_footer">DEMO VERSION • Real internet activation not connected</string>
+    <string name="demo_banner_short">Local demo mode • No real payments or SIM activation</string>
+    <string name="login_subtitle">Create your local demo profile to explore data packs, wallet, orders, and admin analytics.</string>
+    <string name="login_disclaimer">Demo login only. OTP SMS verification is not connected to a live telecom server.</string>
+    <string name="payment_disclaimer">Payment gateway is not connected. No real money will be charged. UPI verification via an authorized gateway webhook is required before live launch.</string>
+    <string name="wallet_disclaimer">This adds local demo credit only. Real deposits require verified UPI gateway settlement.</string>
+    <string name="sharing_disclaimer">Data sharing is available only when your telecom operator supports and authorizes transfer or resale. No SIM data is transferred by this demo app.</string>
+    <string name="admin_disclaimer">This is a local demo dashboard. Server-side admin authentication and verified sales reports must be added before launch.</string>
+</resources>
